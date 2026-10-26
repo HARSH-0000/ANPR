@@ -1,27 +1,34 @@
-# Automatic Number Plate Detection
+# ANPR
 
-https://anpr-9s41.onrender.com/
+Automatic Number Plate Recognition (ANPR) project focused on detecting and reading vehicle number plates from images and video.
 
-VisionX is a web-based object detection application built with FastAPI. It allows users to perform object detection either by uploading an image or using a live webcam. The application communicates with a deployed machine-learning inference API and provides configurable inference parameters such as confidence threshold, IoU threshold, and image size.
+## Overview
+This project demonstrates a practical computer vision workflow for reading number plates from real-world inputs using image processing and OCR-style recognition techniques.
 
-Features
-Image Upload Detection
-Upload JPG, JPEG, PNG, or WebP images.
-Preview the selected image before inference.
-Send the image to the deployed object-detection API.
+## Features
+- Plate detection in image and video frames
+- Image preprocessing for better recognition accuracy
+- OCR or recognition pipeline for extracting plate text
+- Easy-to-extend architecture for experimentation
 
-Live Webcam Detection
-Access the user's webcam directly from the browser.
-Capture a webcam frame.
-Send the captured frame for object detection.
+## Tech Stack
+- Python
+- OpenCV
+- OCR / CV libraries
+- Jupyter Notebooks or script-based workflows
 
-Configurable Inference
-Confidence threshold (conf)
-IoU threshold (iou)
-Image size (imgsz)
+## Getting Started
+```bash
+git clone https://github.com/HARSH-0000/ANPR.git
+cd ANPR
+pip install -r requirements.txt
+```
 
-FastAPI Backend
-Handles image uploads.
-Forwards requests to the deployed ML inference service.
-Returns prediction results as JSON.
+## Usage
+Run the main script or notebook to process sample media and inspect the detected plate text.
 
+## Project Status
+This is an active computer vision project intended for learning, experimentation, and improvement.
+
+## License
+For educational and research use.
